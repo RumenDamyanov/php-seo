@@ -7,7 +7,7 @@
   </testsuites>
   <coverage>
     <report>
-      <html outputDirectory="coverage-report" lowUpperBound="50" highLowerBound="90"/>
+      <html outputDirectory="build/coverage-html" lowUpperBound="50" highLowerBound="90"/>
       <text outputFile="php://stdout" showUncoveredFiles="false"/>
       <clover outputFile="coverage.xml"/>
     </report>

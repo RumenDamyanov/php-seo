@@ -40,12 +40,12 @@ junit.xml
 *.log
 
 # Temporary ignored
-wiki/
+/wiki/
 examples/
 
 # Temporary files
 *.tmp
 *.temp
 *.bak
-
 composer.lock
+.phpcs-cache

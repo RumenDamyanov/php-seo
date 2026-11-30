@@ -542,10 +542,10 @@ foreach ($posts as $post) {
 composer test
 
 # Run tests with coverage
-composer test-coverage
+composer coverage
 
 # Generate HTML coverage report
-composer test-coverage-html
+composer coverage-html
 
 # Run specific test
 ./vendor/bin/pest tests/Unit/SeoManagerTest.php
@@ -627,32 +627,17 @@ If you find this package helpful, consider:
 
 ### SEO Package Family
 
-This package is part of a multi-language SEO ecosystem:
+- 🐘 **[php-seo](https://github.com/RumenDamyanov/php-seo)** - PHP 8.3+ implementation (this package)
+- 📘 **[npm-seo](https://github.com/RumenDamyanov/npm-seo)** - TypeScript implementation for Node.js
 
-- **[@rumenx/seo](https://www.npmjs.com/package/@rumenx/seo)** - JavaScript/TypeScript SEO package for Node.js and browsers
-  - 📦 [NPM Package](https://www.npmjs.com/package/@rumenx/seo)
-  - 💻 [GitHub Repository](https://github.com/RumenDamyanov/npm-seo)
-  - ⚡ Framework-agnostic with React, Vue, Angular integrations
-  - 🚀 Works in both Node.js and browser environments
+## 🔗 Recommended Projects
 
-- **php-seo** (this package) - PHP SEO package for Laravel, Symfony, and any PHP project
-  - 🐘 PHP 8.3+ with full type safety
-  - 🤖 AI-powered content generation
-  - 🏗️ Framework-agnostic with Laravel/Symfony integrations
-
-- **go-seo** (planned) - Go SEO package
-  - 🚀 High-performance SEO optimization for Go applications
-  - Coming soon!
-
-All packages share similar APIs and best practices, making it easy to work across different tech stacks.
-
-### Related Projects
-
-- [php-chatbot](https://github.com/RumenDamyanov/php-chatbot) - AI powered chatbot package
-- [php-sitemap](https://github.com/RumenDamyanov/php-sitemap) - Framework-agnostic sitemap generation
-- [php-feed](https://github.com/RumenDamyanov/php-feed) - Framework-agnostic rss feed generation
-- [php-geolocation](https://github.com/RumenDamyanov/php-geolocation) - Framework-agnostic geolocation detection and handling for PHP
-- More projects coming soon!
+- 📅 **[php-calendar](https://github.com/RumenDamyanov/php-calendar)** - RFC 5545 calendar files for Laravel, Symfony, and plain PHP
+- 🤖 **[php-chatbot](https://github.com/RumenDamyanov/php-chatbot)** - AI chat completions for PHP applications
+- 📰 **[php-feed](https://github.com/RumenDamyanov/php-feed)** - RSS and Atom feeds
+- 🌍 **[php-geolocation](https://github.com/RumenDamyanov/php-geolocation)** - Cloudflare visitor country, language, and client headers
+- 🗺️ **[php-sitemap](https://github.com/RumenDamyanov/php-sitemap)** - XML, HTML, text, and Google News sitemaps
+- 👤 **[php-vcard](https://github.com/RumenDamyanov/php-vcard)** - vCard contact files for PHP applications
 
 ---
 

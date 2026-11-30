@@ -29,7 +29,8 @@
     "support": {
         "issues": "https://github.com/RumenDamyanov/php-seo/issues",
         "source": "https://github.com/RumenDamyanov/php-seo",
-        "docs": "https://github.com/RumenDamyanov/php-seo/wiki"
+        "docs": "https://github.com/RumenDamyanov/php-seo/wiki",
+        "wiki": "https://github.com/RumenDamyanov/php-seo/wiki"
     },
     "funding": [
         {
@@ -38,7 +39,7 @@
         }
     ],
     "require": {
-        "php": "^8.3",
+        "php": ">=8.3",
         "ext-curl": "*",
         "ext-json": "*",
         "guzzlehttp/guzzle": "^7.8",
@@ -48,7 +49,6 @@
         "psr/simple-cache": "^3.0"
     },
     "require-dev": {
-        "friendsofphp/php-cs-fixer": "^3.48",
         "laravel/framework": "^12.0",
         "mockery/mockery": "^1.6",
         "orchestra/testbench": "^10.0",
@@ -56,7 +56,8 @@
         "pestphp/pest-plugin-type-coverage": "^4.0",
         "phpstan/phpstan": "^2.1",
         "phpstan/phpstan-strict-rules": "^2.0",
-        "squizlabs/php_codesniffer": "^3.8 || ^4.0",
+        "phpunit/phpunit": "^12.0",
+        "squizlabs/php_codesniffer": "^4.0",
         "symfony/dependency-injection": "^7.3",
         "symfony/framework-bundle": "^7.0",
         "symfony/http-kernel": "^7.3",
@@ -80,16 +81,17 @@
     },
     "scripts": {
         "test": "pest",
-        "test-coverage": "pest --coverage",
-        "test-coverage-html": "pest --coverage-html coverage",
-        "analyze": "phpstan analyse",
-        "style": "phpcs",
-        "style-fix": "php-cs-fixer fix",
+        "coverage": "pest --coverage",
+        "coverage-html": "pest --coverage-html=build/coverage-html --coverage-clover=coverage.xml",
+        "analyze": "phpstan analyse --configuration=phpstan.neon",
+        "style": "phpcs --standard=phpcs.xml src tests",
+        "style-fix": "phpcbf --standard=phpcs.xml src tests",
         "quality": [
-            "@style",
+            "@test",
             "@analyze",
-            "@test"
+            "@style"
         ],
+        "fix": "@style-fix",
         "post-autoload-dump": [
             "@php ./vendor/bin/testbench package:discover --ansi"
         ]
@@ -108,7 +110,8 @@
         "sort-packages": true,
         "allow-plugins": {
             "pestphp/pest-plugin": true
-        }
+        },
+        "optimize-autoloader": true
     },
     "minimum-stability": "stable",
     "prefer-stable": true
