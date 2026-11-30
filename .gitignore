@@ -47,3 +47,5 @@ examples/
 *.tmp
 *.temp
 *.bak
+
+composer.lock
