@@ -629,6 +629,7 @@ If you find this package helpful, consider:
 
 - 🐘 **[php-seo](https://github.com/RumenDamyanov/php-seo)** - PHP 8.3+ implementation (this package)
 - 📘 **[npm-seo](https://github.com/RumenDamyanov/npm-seo)** - TypeScript implementation for Node.js
+- 🦀 **[rust-seo](https://github.com/RumenDamyanov/rust-seo)** - Rust implementation for meta tags, JSON-LD, and a deterministic score
 
 ## 🔗 Recommended Projects
 
