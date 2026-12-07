@@ -33,7 +33,7 @@
 
 ### 🚀 Modern PHP
 
-- **Type-safe**: Full PHP 8.3+ type declarations and strict types
+- **Type-safe**: Full PHP 8.4+ type declarations and strict types
 - **Fluent Interface**: Chainable methods for elegant, readable code
 - **Extensible**: Plugin architecture for custom analyzers and generators
 - **High Performance**: Optimized for speed with caching and lazy loading
@@ -70,7 +70,7 @@ composer require rumenx/php-seo
 
 ### Requirements
 
-- PHP 8.3 or higher (security support until 31 Dec 2027; also tested on 8.4 and 8.5)
+- PHP 8.4 or higher (tested on 8.4, 8.5, and 8.6; PHP 8.3 stays on the previous release)
 - ext-json
 - ext-curl
 
@@ -627,7 +627,7 @@ If you find this package helpful, consider:
 
 ### SEO Package Family
 
-- 🐘 **[php-seo](https://github.com/RumenDamyanov/php-seo)** - PHP 8.3+ implementation (this package)
+- 🐘 **[php-seo](https://github.com/RumenDamyanov/php-seo)** - PHP 8.4+ implementation (this package)
 - 📘 **[npm-seo](https://github.com/RumenDamyanov/npm-seo)** - TypeScript implementation for Node.js
 - 🦀 **[rust-seo](https://github.com/RumenDamyanov/rust-seo)** - Rust implementation for meta tags, JSON-LD, and a deterministic score
 
@@ -639,6 +639,8 @@ If you find this package helpful, consider:
 - 🌍 **[php-geolocation](https://github.com/RumenDamyanov/php-geolocation)** - Cloudflare visitor country, language, and client headers
 - 🗺️ **[php-sitemap](https://github.com/RumenDamyanov/php-sitemap)** - XML, HTML, text, and Google News sitemaps
 - 👤 **[php-vcard](https://github.com/RumenDamyanov/php-vcard)** - vCard contact files for PHP applications
+- 🧮 **[php-assign](https://github.com/RumenDamyanov/php-assign)** - linear assignment for rectangular cost tables
+- 🔤 **[php-langid](https://github.com/RumenDamyanov/php-langid)** - language detection for text and files
 
 ---
 

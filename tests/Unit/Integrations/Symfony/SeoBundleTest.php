@@ -40,12 +40,12 @@ class SeoBundleTest extends TestCase
         // Since ContainerConfigurator is complex to mock, we test that the method exists
         // and has the correct signature instead
         $reflection = new \ReflectionClass($this->bundle);
-        $method = $reflection->getMethod('configure');
+        $method = $reflection->getMethod('loadExtension');
 
         $this->assertTrue($method->isPublic());
-        $this->assertEquals(1, $method->getNumberOfParameters());
+        $this->assertEquals(3, $method->getNumberOfParameters());
 
-        $parameter = $method->getParameters()[0];
+        $parameter = $method->getParameters()[1];
         $this->assertEquals('container', $parameter->getName());
     }
 
@@ -89,8 +89,8 @@ class SeoBundleTest extends TestCase
         $buildMethod = $reflection->getMethod('build');
         $this->assertTrue($buildMethod->isPublic());
 
-        $configureMethod = $reflection->getMethod('configure');
-        $this->assertTrue($configureMethod->isPublic());
+        $loadExtensionMethod = $reflection->getMethod('loadExtension');
+        $this->assertTrue($loadExtensionMethod->isPublic());
 
         $getPathMethod = $reflection->getMethod('getPath');
         $this->assertTrue($getPathMethod->isPublic());
@@ -127,12 +127,12 @@ class SeoBundleTest extends TestCase
     public function test_bundle_configure_method_signature(): void
     {
         $reflection = new \ReflectionClass($this->bundle);
-        $method = $reflection->getMethod('configure');
+        $method = $reflection->getMethod('loadExtension');
 
-        $this->assertEquals('configure', $method->getName());
-        $this->assertEquals(1, $method->getNumberOfParameters());
+        $this->assertEquals('loadExtension', $method->getName());
+        $this->assertEquals(3, $method->getNumberOfParameters());
 
-        $parameter = $method->getParameters()[0];
+        $parameter = $method->getParameters()[1];
         $this->assertEquals('container', $parameter->getName());
 
         $parameterType = $parameter->getType();
@@ -202,11 +202,11 @@ class SeoBundleTest extends TestCase
     {
         // Test the configure method exists and is properly declared
         $reflection = new \ReflectionClass($this->bundle);
-        $this->assertTrue($reflection->hasMethod('configure'));
+        $this->assertTrue($reflection->hasMethod('loadExtension'));
 
-        $method = $reflection->getMethod('configure');
+        $method = $reflection->getMethod('loadExtension');
         $this->assertTrue($method->isPublic());
-        $this->assertEquals('configure', $method->getName());
+        $this->assertEquals('loadExtension', $method->getName());
     }
 
     public function test_bundle_configure_imports_services_yaml(): void
@@ -220,21 +220,21 @@ class SeoBundleTest extends TestCase
         $this->assertIsReadable($servicesPath);
 
         // Test that configure method exists and is callable
-        $this->assertTrue(method_exists($this->bundle, 'configure'));
-        $this->assertTrue(is_callable([$this->bundle, 'configure']));
+        $this->assertTrue(method_exists($this->bundle, 'loadExtension'));
+        $this->assertTrue(is_callable([$this->bundle, 'loadExtension']));
     }
 
     public function test_bundle_configure_calls_import(): void
     {
         // Test configure method by calling it directly to trigger line 29
         $reflection = new \ReflectionClass($this->bundle);
-        $method = $reflection->getMethod('configure');
+        $method = $reflection->getMethod('loadExtension');
 
         // Verify the method exists and is public
         $this->assertTrue($method->isPublic());
 
         // Since ContainerConfigurator is final, we can't mock it directly
-        // But we can verify the configure method exists and would be called
-        $this->assertTrue(method_exists($this->bundle, 'configure'));
+        // But we can verify the loadExtension method exists and would be called
+        $this->assertTrue(method_exists($this->bundle, 'loadExtension'));
     }
 }

@@ -39,7 +39,7 @@
         }
     ],
     "require": {
-        "php": ">=8.3",
+        "php": ">=8.4",
         "ext-curl": "*",
         "ext-json": "*",
         "guzzlehttp/guzzle": "^7.8",
@@ -49,24 +49,24 @@
         "psr/simple-cache": "^3.0"
     },
     "require-dev": {
-        "laravel/framework": "^12.0",
+        "laravel/framework": "^13.35",
         "mockery/mockery": "^1.6",
-        "orchestra/testbench": "^10.0",
-        "pestphp/pest": "^4.0",
-        "pestphp/pest-plugin-type-coverage": "^4.0",
+        "orchestra/testbench": "^11.3",
+        "pestphp/pest": "^5.4",
+        "pestphp/pest-plugin-type-coverage": "^5.0",
         "phpstan/phpstan": "^2.1",
         "phpstan/phpstan-strict-rules": "^2.0",
-        "phpunit/phpunit": "^12.0",
+        "phpunit/phpunit": "^13.4",
         "squizlabs/php_codesniffer": "^4.0",
-        "symfony/dependency-injection": "^7.3",
-        "symfony/framework-bundle": "^7.0",
-        "symfony/http-kernel": "^7.3",
-        "symfony/var-dumper": "^7.0",
+        "symfony/dependency-injection": "^8.1",
+        "symfony/framework-bundle": "^8.1",
+        "symfony/http-kernel": "^8.1",
+        "symfony/var-dumper": "^8.1",
         "twig/twig": "^3.21"
     },
     "suggest": {
-        "laravel/framework": "For Laravel integration (^10.0|^11.0|^12.0)",
-        "symfony/framework-bundle": "For Symfony integration (^6.0|^7.0)",
+        "laravel/framework": "For Laravel integration (^13.0)",
+        "symfony/framework-bundle": "For Symfony integration (^8.1)",
         "monolog/monolog": "For enhanced logging support"
     },
     "autoload": {

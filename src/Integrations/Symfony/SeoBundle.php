@@ -22,9 +22,11 @@ class SeoBundle extends Bundle
     }
 
     /**
-     * Configure the container.
+     * Load bundle services.
+     *
+     * @param array<mixed> $config
      */
-    public function configure(ContainerConfigurator $container): void
+    public function loadExtension(array $config, ContainerConfigurator $container, ContainerBuilder $builder): void
     {
         $container->import('../Resources/config/services.yaml');
     }

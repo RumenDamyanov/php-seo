@@ -237,7 +237,6 @@ class SeoFacadeTest extends TestCase
         // Test the protected method through reflection
         $reflection = new \ReflectionClass(SeoFacade::class);
         $method = $reflection->getMethod('getFacadeAccessor');
-        $method->setAccessible(true);
 
         $accessor = $method->invoke(null);
         $this->assertEquals('seo', $accessor);

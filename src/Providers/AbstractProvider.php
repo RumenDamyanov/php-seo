@@ -139,8 +139,6 @@ abstract class AbstractProvider implements ProviderInterface
         $httpCode = curl_getinfo($ch, CURLINFO_HTTP_CODE);
         $error = curl_error($ch);
 
-        curl_close($ch);
-
         if ($error !== '') {
             throw ProviderException::communicationError($this->getName(), "cURL error: {$error}");
         }
